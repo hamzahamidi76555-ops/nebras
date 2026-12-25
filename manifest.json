@@ -1,0 +1,12 @@
+{
+  "name": "نبراس — مساعد الذكاء الاصطناعي",
+  "short_name": "نبراس",
+  "description": "مساعد ذكاء اصطناعي باللغة العربية مخصص للهواتف.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19"
+}
